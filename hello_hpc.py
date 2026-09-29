@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Simple script to test HPC file upload."""
+
+print("Hello from HPC!")
+print("This is a test script for practicing file uploads.")
+print("Success!")
